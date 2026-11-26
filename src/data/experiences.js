@@ -36,32 +36,32 @@ const experiences = [
     ],
   },
 
-  {
-    category: "work",
+  // {
+  //   category: "work",
 
-    title: "Fasilitator Google Cloud Arcade 2025",
+  //   title: "Fasilitator Google Cloud Arcade 2025",
 
-    company: "Google Cloud",
+  //   company: "Google Cloud",
 
-    location: "Bengkulu, Indonesia (Remote)",
+  //   location: "Bengkulu, Indonesia (Remote)",
 
-    year: "Agu 2025 - Okt 2025",
+  //   year: "Agu 2025 - Okt 2025",
 
-    description:
-      "Mendampingi dan membimbing peserta selama proses pembelajaran dalam memahami konsep serta implementasi teknologi yang digunakan pada program, sekaligus memberikan dukungan teknis untuk membantu penyelesaian setiap milestone. Mengelola komunikasi melalui WhatsApp, Discord, dan Telegram sebagai sarana koordinasi, diskusi, dan penyelesaian kendala teknis guna menciptakan pengalaman belajar yang efektif dan kolaboratif.",
+  //   description:
+  //     "Mendampingi dan membimbing peserta selama proses pembelajaran dalam memahami konsep serta implementasi teknologi yang digunakan pada program, sekaligus memberikan dukungan teknis untuk membantu penyelesaian setiap milestone. Mengelola komunikasi melalui WhatsApp, Discord, dan Telegram sebagai sarana koordinasi, diskusi, dan penyelesaian kendala teknis guna menciptakan pengalaman belajar yang efektif dan kolaboratif.",
 
-    tech: [
-      "Google Cloud",
-      "Cloud Computing",
-      "Mentoring",
-      "Communication",
-    ],
+  //   tech: [
+  //     "Google Cloud",
+  //     "Cloud Computing",
+  //     "Mentoring",
+  //     "Communication",
+  //   ],
 
-    images: [
-      "/img/fasil3.jpg",
-      "/img/fasil2.jpeg",
-    ],
-  },
+  //   images: [
+  //     "/img/fasil3.jpg",
+  //     "/img/fasil2.jpeg",
+  //   ],
+  // },
 
   {
     category: "work",
@@ -319,7 +319,6 @@ const experiences = [
       "/Himatif/Hima7.webp",
       "/Himatif/Hima6.webp",
       "/Himatif/Hima5.webp",
-      "/Himatif/hima2.webp",
       "/Himatif/Hima4.webp",
       "/Himatif/Hima8.webp",
     ],
